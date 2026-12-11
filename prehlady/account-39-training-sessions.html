@@ -6,6 +6,12 @@
 body {
 font-family: Arial, Helvetica, sans-serif;
 }
+
+.payme_txt img {
+  width: 100px;
+  align: middle;
+}
+
 .table_component {
 overflow: auto;
 width: 100%;
@@ -49,51 +55,43 @@ text-align: right!important
 }
     </style>
     <title>Prehľad tréningov pre účet č. 39</title>
+    <p></p>
 </head>
 <body>
 
 <div class="table_component" role="region" tabindex="0">
-    <h2>Tréningy priradené účtu: Marek Šu</h2>
-    <p>Zoznam tréningov na ktorých sa zúčastnil lezec priradený k tomuto účtu.</p>
+    <h2>Tréningy a platby priradené k účtu: Marek Šu</h2>
+    <p>Bilancia účtu: <b>     -3.30</b> EUR</p>
+        <p>Prosím, uhraďte sumu <b>      3.30</b> EUR na účet <b>SK74 8330 0000 0027 0327 5077</b> s variabilným symbolom <b>9025</b>.</p>
+        <div class="payme_txt">
+            <p>Zaplatiť pomocou <a href="https://payme.sk/2/p/PME?IBAN=SK7483300000002703275077&amp;AM=3.30&amp;CC=EUR&amp;PI=%2FVS9025%2FSS%2FKS&amp;CN=Skopek%2C+Peter"><img src="img/payme/white-on-blue.svg" alt="payme" role="img"/></a></p>
+        </div>
+    <br/>
     <table>
         <tr>
             <th>Dátum</th>
-            <th>Lezci</th>
-            <th>Prvý tréning</th>
+            <th>Cena za tréning</th>
+            <th>Platba</th>
         </tr>
 
             <tr>
-                <td>27.03.2026</td>
-                <td>[PeterS, IgorT, MiroM, EmaM, MirkaK, Fifo, BranoO, JakubM, LubkaB, MojoB, RomanB, SasaB, VikyB, OlgaP, HankaP, MarekSu, SlavoH, JankaH, MonikaB, PatrikS, RadankaS, KatkaS]</td>
-                <td>[LukasP]</td>
+                <td><a href="treningy.html#11.12.2026">11.12.2026</a></td>
+                <td class="dcf-txt-right">      3.30</td>
+                <td class="dcf-txt-right"></td>
             </tr>
-            <tr>
-                <td>20.02.2026</td>
-                <td>[RadimK, IgorT, AlicaF, RadoP, MonikaB, JakubM, MarekSu, NataliaT, KatkaT, AnickaT, VasekH]</td>
-                <td>[]</td>
-            </tr>
-            <tr>
-                <td>26.12.2025</td>
-                <td>[PeterS, SasaB, SlavoH, OlgaP, IgorT, DenisaP, MarekSu, PeterPa, OndrejS, HankaP, AnickaT, LubkaB, MojoB, RomanB, VikyB]</td>
-                <td>[]</td>
-            </tr>
-            <tr>
-                <td>22.12.2025</td>
-                <td>[PeterS, OlgaP, VeronikaM, MirkaK, JaroM, SamoZ, MiroP, RadoP, DenisaP, SaraS, MarekSu, OndrejSk, HankaP, LubkaB, BranoO, Fifo]</td>
-                <td>[PeterPa]</td>
-            </tr>
-            <tr>
-                <td>05.12.2025</td>
-                <td>[PeterS, SlavoH, OlgaP, MiroM, RadoP, SasaB, DenisaP, SaraS, MarekSu, JakubM, JakubPr, HankaP, RomanB, VikyB]</td>
-                <td>[JurajG]</td>
-            </tr>
-            <tr>
-                <td>24.10.2025</td>
-                <td>[PeterS, SlavoH, IgorT, RadoP, MiroP, PatrikS, JakubM, MarekSu, SebastienN, JakubP, OndrejS, MirkaK, NataliaT, AnickaT, KatkaT, Fifo, RadankaS, KatkaS]</td>
-                <td>[EliskaF, SasaB, TamaraB]</td>
-            </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Spolu:</td>
+            <td class="dcf-txt-right">      3.30</td>
+            <td class="dcf-txt-right"></td>
+        </tr>
+
     </table>
-    <p><small>Vygenerované 19.08.2026 - 11:01:33</small></p>
+    <p><small>Vygenerované 11.12.2026 - 20:52:51</small></p>
 </div>
 </body>
 </html>
